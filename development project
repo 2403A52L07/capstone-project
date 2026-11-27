@@ -1,0 +1,12 @@
+3. For Danchanala Pavan (Frontend UI/UX & Live Demonstration)
+text
+Excited to unveil our B.Tech Capstone Project at SR University: SRU Assistant — A Student-First Academic AI Assistant built on RAG! 💻✨
+Even the smartest RAG pipeline needs a clean, trustworthy interface where students can verify every answer instead of blindly trusting AI output.
+As part of Team 235 (School of CS&AI), I designed and built the Frontend Web Interface & Live Demo Experience:
+🔹 Student Assistant Portal: Built a fast, responsive Single-Page Application using pure HTML5, CSS3, and vanilla ES6+ JavaScript (zero Node/NPM build overhead).
+🔹 Interactive Citation Evidence Drawer: Every answer includes clickable inline citations ([1], [2]) that open a modal showing the exact official document name, page number, section, retrieved passage, and clickable links when grounded from sru.edu.in.
+🔹 System & Admin Dashboard: Added real-time telemetry (Ollama model status, SQLite vector count, BM25 index sync), retrieval mode switching, and a drag-and-drop PDF/DOCX/TXT upload zone with auto-indexing.
+🔹 Grounded UX: Surfaces Grounding Trust badges, conflict notices, and safe refusals whenever evidence is missing.
+Grateful to our guide Dr. Balajee Maram, HoD Dr. CH. Sandeep, Dean Dr. M. Sheshikala, and my teammates Enjamuri Sai Nithin Ramanujan, Sunkari Sai, Azmeera Tharun, and Bolagani Sushanth!
+🔗 GitHub: https://github.com/sainithinramanujanenjamuri/SRU-Assistant
+#FrontendDevelopment #UIUX #JavaScript #FastAPI #RAG #AI #WebDevelopment #CapstoneProject #SRUniversity
